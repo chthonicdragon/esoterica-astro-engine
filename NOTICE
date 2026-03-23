@@ -1,0 +1,10 @@
+Esoterica Astro Engine
+Copyright (c) 2026
+
+This project is published as an open-core astrology calculation service.
+
+Important notices:
+- The application code is intended for AGPL-3.0 distribution.
+- It integrates Kerykeion and Swiss Ephemeris compatible workflows.
+- Swiss Ephemeris data files are not bundled here by default.
+- Review the official Swiss Ephemeris licensing terms before commercial or tightly-coupled deployments.

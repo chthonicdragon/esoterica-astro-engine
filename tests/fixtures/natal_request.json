@@ -1,0 +1,15 @@
+{
+  "subject": {
+    "date": "1990-01-01",
+    "time": "12:30:00",
+    "timezone": "+03:00",
+    "lat": 55.7558,
+    "lng": 37.6176
+  },
+  "options": {
+    "zodiac": "tropical",
+    "house_system": "placidus",
+    "aspects": ["conjunction", "sextile", "square", "trine", "opposition", "quincunx"],
+    "transit_at": "2026-03-23T12:00:00+03:00"
+  }
+}
